@@ -102,6 +102,7 @@ Classical ML and NLP models trained, evaluated against baselines and published w
 
 ## 🏆 Certifications
 
+
 <p align="center">
 <img src="https://img.shields.io/badge/AI%2FML%20Springboard-Infosys%20Springboard-FF6F00?style=for-the-badge" />
 <img src="https://img.shields.io/badge/AI%20Agent%20Architect-IBM%20SkillBuild-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" />
