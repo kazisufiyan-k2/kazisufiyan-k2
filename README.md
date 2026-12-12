@@ -57,7 +57,6 @@ AI chatbot automation for customer engagement, multi-agent workflows with LangGr
 Classical ML and NLP models trained, evaluated against baselines and published with honest model cards.
 
 <br>
-
 ## 🛠️ Tech Stack
 
 **AI / ML & Generative AI**
