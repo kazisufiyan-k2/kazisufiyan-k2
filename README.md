@@ -50,6 +50,7 @@ Vertex AI, Cloud Run, IAM authentication patterns, signed URL delivery and Cloud
 ### Production API Engineering
 FastAPI backends with authentication, CORS handling, connection pooling and containerized deployment.
 
+
 ### Automation & Agentic Systems
 AI chatbot automation for customer engagement, multi-agent workflows with LangGraph, and RAG pipelines.
 
