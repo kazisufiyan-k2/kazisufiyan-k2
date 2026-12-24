@@ -47,6 +47,7 @@ Built multimodal embedding pipelines for image and text retrieval, powering a pr
 ### Cloud AI Infrastructure
 Vertex AI, Cloud Run, IAM authentication patterns, signed URL delivery and Cloud Build CI/CD.
 
+
 ### Production API Engineering
 FastAPI backends with authentication, CORS handling, connection pooling and containerized deployment.
 
