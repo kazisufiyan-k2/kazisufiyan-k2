@@ -92,7 +92,6 @@ Classical ML and NLP models trained, evaluated against baselines and published w
 <br>
 
 ## 🔬 Currently Building & Exploring
-
 - A multi-agent AI hiring platform that evaluates candidates by proof of work, not just resumes
 - RAG and multi-agent AI systems in production
 - Cloud-native ML infrastructure at scale
