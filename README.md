@@ -29,16 +29,6 @@ I'm an AI Engineer and AI Team Lead in Surat, building **LLM applications, AI ag
 <img src="https://img.shields.io/badge/GenAI%20%26%20AI%20Agents-312E81?style=for-the-badge" alt="GenAI &amp; AI Agents" /> <img src="https://img.shields.io/badge/Computer%20Vision%20%26%20Retrieval-155E75?style=for-the-badge" alt="Computer Vision &amp; Retrieval" /> <img src="https://img.shields.io/badge/AI%20Engineering-1E3A5F?style=for-the-badge" alt="AI Engineering" /> <img src="https://img.shields.io/badge/Machine%20Learning-3B2764?style=for-the-badge" alt="Machine Learning" />
 </div>
 
-## Experience
-
-### AI Engineer & AI Team Lead · Labh Enterprise
-**Surat, India · July 2026 – Present**
-
-- Lead a small team building AI-first products for a textile-tech business.
-- Build visual search and conversational AI systems, including RAG chatbots.
-- Work on a WhatsApp team-inbox product for sales, with planned ERP/CRM integration.
-- Lead the migration of cloud infrastructure from Google Cloud to AWS.
-
 ## Open Source Contributions
 
 **8 merged pull requests** across external projects, with another **25 open** for review.
