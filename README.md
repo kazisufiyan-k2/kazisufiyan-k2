@@ -31,7 +31,7 @@ I'm an AI Engineer and AI Team Lead in Surat, building **LLM applications, AI ag
 
 ## Open Source Contributions
 
-**8 merged pull requests** across external projects, with another **25 open** for review.
+**9 merged pull requests** across external projects, with another **24 open** for review.
 
 ### Merged contributions
 
@@ -68,6 +68,17 @@ I'm an AI Engineer and AI Team Lead in Surat, building **LLM applications, AI ag
 </tr>
 </table>
 
+<table>
+<tr>
+<td valign="top">
+<p><a href="https://github.com/edulinq"><img src="https://github.com/edulinq.png?size=72" width="36" height="36" align="center" alt="edulinq" /></a> &nbsp; <a href="https://github.com/edulinq"><b>Edulinq</b></a> &nbsp; <sub>1 merged</sub></p>
+<ul>
+<li><a href="https://github.com/edulinq/quiz-composer/pull/74"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=8250DF&amp;label=%2374&amp;message=MERGED&amp;labelColor=0D1117&amp;logo=git&amp;logoColor=FFFFFF" alt="#74: MERGED" /></a>&nbsp; <b>quiz-composer</b> · Passed style from core types to the renderers</li>
+</ul>
+</td>
+</tr>
+</table>
+
 ### Open pull requests
 
 <table>
@@ -84,7 +95,6 @@ I'm an AI Engineer and AI Team Lead in Surat, building **LLM applications, AI ag
 <table>
 <tr><td valign="top" width="100%"><p><a href="https://github.com/deepchem"><img src="https://github.com/deepchem.png?size=56" width="28" height="28" align="center" alt="deepchem" /></a> &nbsp; <b>DeepChem</b> &nbsp; <sub>1 open</sub></p><ul><li><a href="https://github.com/deepchem/deepchem/pull/5338"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%235338&amp;labelColor=238636" alt="OPEN: #5338" /></a>&nbsp; Simplified model loading by mapping parameters by name</li></ul></td></tr>
 <tr><td valign="top" width="100%"><p><a href="https://github.com/idtlab"><img src="https://github.com/idtlab.png?size=56" width="28" height="28" align="center" alt="idtlab" /></a> &nbsp; <b>IDT Lab</b> &nbsp; <sub>4 open</sub></p><ul><li><a href="https://github.com/idtlab/AIDRIN/pull/377"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%23377&amp;labelColor=238636" alt="OPEN: #377" /></a>&nbsp; <b>AIDRIN</b> — Added dependency documentation for integrations and features</li><li><a href="https://github.com/idtlab/AIDRIN/pull/369"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%23369&amp;labelColor=238636" alt="OPEN: #369" /></a>&nbsp; <b>AIDRIN</b> — Hid raw exception details from outlier error messages (<a href="https://github.com/idtlab/AIDRIN/pull/368">related #368</a>)</li><li><a href="https://github.com/idtlab/AIDRIN/pull/353"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%23353&amp;labelColor=238636" alt="OPEN: #353" /></a>&nbsp; <b>AIDRIN</b> — Carried selected Zarr keys through the Globus data path</li></ul></td></tr>
-<tr><td valign="top" width="100%"><p><a href="https://github.com/edulinq"><img src="https://github.com/edulinq.png?size=56" width="28" height="28" align="center" alt="edulinq" /></a> &nbsp; <b>Edulinq</b> &nbsp; <sub>1 open</sub></p><ul><li><a href="https://github.com/edulinq/quiz-composer/pull/74"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%2374&amp;labelColor=238636" alt="OPEN: #74" /></a>&nbsp; Passed styling from core types to the renderers</li></ul></td></tr>
 <tr><td valign="top" width="100%"><p><a href="https://github.com/ErickOF"><img src="https://github.com/ErickOF.png?size=56" width="28" height="28" align="center" alt="ErickOF" /></a> &nbsp; <b>ErickOF</b> &nbsp; <sub>1 open</sub></p><ul><li><a href="https://github.com/ErickOF/Introduction-to-AI-Cloud/pull/1"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%231&amp;labelColor=238636" alt="OPEN: #1" /></a>&nbsp; Improved agent comparison and evaluation functions</li></ul></td></tr>
 <tr><td valign="top" width="100%"><p><a href="https://github.com/geekcomputers"><img src="https://github.com/geekcomputers.png?size=56" width="28" height="28" align="center" alt="geekcomputers" /></a> &nbsp; <b>geekcomputers</b> &nbsp; <sub>1 open</sub></p><ul><li><a href="https://github.com/geekcomputers/Python/pull/3168"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%233168&amp;labelColor=238636" alt="OPEN: #3168" /></a>&nbsp; Refactored image loading and processing for gesture control</li></ul></td></tr>
 <tr><td valign="top" width="100%"><p><a href="https://github.com/ndleah"><img src="https://github.com/ndleah.png?size=56" width="28" height="28" align="center" alt="ndleah" /></a> &nbsp; <b>ndleah</b> &nbsp; <sub>1 open</sub></p><ul><li><a href="https://github.com/ndleah/python-mini-project/pull/435"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=1E293B&amp;label=OPEN&amp;message=%23435&amp;labelColor=238636" alt="OPEN: #435" /></a>&nbsp; Updated the binary search tree example</li></ul></td></tr>
