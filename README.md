@@ -16,12 +16,12 @@
 <div align="center">
 <img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=6D28D9&amp;label=8+merged+PRs&amp;message=OpenCV+%C2%B7+OpenVINO+%C2%B7+more&amp;labelColor=0D1117" alt="8 merged PRs: OpenCV · OpenVINO · more" />
 <img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=0E7490&amp;label=Top+179&amp;message=Homingo+Hackathon&amp;labelColor=0D1117" alt="Top 179: Homingo Hackathon" />
-<img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=1E293B&amp;label=Labh+Enterprise&amp;message=AI+Team+Lead&amp;labelColor=0D1117" alt="Labh Enterprise: AI Team Lead" />
+<img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=1E293B&amp;label=Labh+Enterprise&amp;message=AI+Engineer&amp;labelColor=0D1117" alt="Labh Enterprise: AI Engineer" />
 </div>
 
 ## About Me
 
-I'm an AI Engineer and AI Team Lead in Surat, building **LLM applications, AI agents, RAG systems and computer vision** products. I came from a tier-3 college and taught myself through the internet, open source and real projects. I focus on taking AI products into production and want to help build an AI community in Surat.
+I'm an AI Engineer based in Surat, India, building **LLM applications, AI agents, RAG systems and computer vision** solutions. Largely self-taught through open source and hands-on projects, I focus on turning AI prototypes into reliable, production-ready products that solve real business problems.
 
 > **Startup builder** — building a multi-agent AI platform that automates hiring for small teams (Top 179 / 6,000+ at Homingo Hackathon).
 
