@@ -30,7 +30,7 @@ AI Engineer who turns ideas into production-ready AI products. I build intellige
 
 ## Open Source Contributions
 
-**9 merged pull requests** across external projects, with another **24 open** for review.
+**12 merged pull requests** across external projects, with another **26 open** for review.
 
 ### Merged contributions
 
@@ -73,6 +73,19 @@ AI Engineer who turns ideas into production-ready AI products. I build intellige
 <p><a href="https://github.com/edulinq"><img src="https://github.com/edulinq.png?size=72" width="36" height="36" align="center" alt="edulinq" /></a> &nbsp; <a href="https://github.com/edulinq"><b>Edulinq</b></a> &nbsp; <sub>1 merged</sub></p>
 <ul>
 <li><a href="https://github.com/edulinq/quiz-composer/pull/74"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=8250DF&amp;label=%2374&amp;message=MERGED&amp;labelColor=0D1117&amp;logo=git&amp;logoColor=FFFFFF" alt="#74: MERGED" /></a>&nbsp; <b>quiz-composer</b> · Passed style from core types to the renderers</li>
+</ul>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top">
+<p><a href="https://github.com/pydata"><img src="https://github.com/pydata.png?size=72" width="36" height="36" align="center" alt="pydata" /></a> &nbsp; <a href="https://github.com/pydata/xarray"><b>xarray (PyData)</b></a> &nbsp; <sub>3 merged</sub></p>
+<ul>
+<li><a href="https://github.com/pydata/xarray/pull/12263"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=8250DF&amp;label=%2312263&amp;message=MERGED&amp;labelColor=0D1117&amp;logo=git&amp;logoColor=FFFFFF" alt="#12263: MERGED" /></a>&nbsp; Converted the "Getting Help" docs page to MyST markdown</li>
+<li><a href="https://github.com/pydata/xarray/pull/12262"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=8250DF&amp;label=%2312262&amp;message=MERGED&amp;labelColor=0D1117&amp;logo=git&amp;logoColor=FFFFFF" alt="#12262: MERGED" /></a>&nbsp; Converted the "Overview: Why xarray?" docs page to MyST markdown</li>
+<li><a href="https://github.com/pydata/xarray/pull/12259"><img src="https://img.shields.io/static/v1?style=flat-square&amp;color=8250DF&amp;label=%2312259&amp;message=MERGED&amp;labelColor=0D1117&amp;logo=git&amp;logoColor=FFFFFF" alt="#12259: MERGED" /></a>&nbsp; Converted the "How do I ..." docs page to MyST markdown</li>
 </ul>
 </td>
 </tr>
