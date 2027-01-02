@@ -21,7 +21,7 @@
 
 ## About Me
 
-I'm an AI Engineer based in Surat, India, building **LLM applications, AI agents, RAG systems and computer vision** solutions. Largely self-taught through open source and hands-on projects, I focus on turning AI prototypes into reliable, production-ready products that solve real business problems.
+AI Engineer who turns ideas into production-ready AI products. I build intelligent systems that solve real business problems, and I contribute to open source projects like OpenCV and OpenVINO. Self-taught, hands-on and always shipping.
 
 > **Startup builder** — building a multi-agent AI platform that automates hiring for small teams (Top 179 / 6,000+ at Homingo Hackathon).
 
@@ -219,8 +219,7 @@ I'm an AI Engineer based in Surat, India, building **LLM applications, AI agents
 ## GitHub Activity
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=kazisufiyan-k2&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=8B5CF6&amp;curStreakLabel=22D3EE&amp;excludeDaysLabel=A78BFA&amp;dates=A5B4FC&amp;sideLabels=E2E8F0&amp;stroke=30363D" width="500" alt="GitHub contribution streak" /><br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kazisufiyan-k2&amp;theme=tokyo-night&amp;bg_color=0d1117&amp;color=22d3ee&amp;line=8b5cf6&amp;point=22d3ee&amp;area=true&amp;area_color=8b5cf6&amp;hide_border=true&amp;custom_title=GitHub+Activity" width="100%" alt="GitHub activity graph" />
+<img src="https://streak-stats.demolab.com?user=kazisufiyan-k2&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=8B5CF6&amp;curStreakLabel=22D3EE&amp;excludeDaysLabel=A78BFA&amp;dates=A5B4FC&amp;sideLabels=E2E8F0&amp;stroke=30363D" width="380" alt="GitHub contribution streak" />
 </div>
 
 ## Education
