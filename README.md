@@ -15,7 +15,7 @@
 
 <div align="center">
 <img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=6D28D9&amp;label=8+merged+PRs&amp;message=OpenCV+%C2%B7+OpenVINO+%C2%B7+more&amp;labelColor=0D1117" alt="8 merged PRs: OpenCV · OpenVINO · more" />
-<img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=0E7490&amp;label=Top+179&amp;message=Homingo+Hackathon&amp;labelColor=0D1117" alt="Top 179: Homingo Hackathon" />
+<img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=0E7490&amp;label=Rank+81+%2F+6%2C000%2B&amp;message=Homingo+Hackathon&amp;labelColor=0D1117" alt="Rank 81 / 6,000+: Homingo Hackathon" />
 <img src="https://img.shields.io/static/v1?style=for-the-badge&amp;color=1E293B&amp;label=Labh+Enterprise&amp;message=AI+Engineer&amp;labelColor=0D1117" alt="Labh Enterprise: AI Engineer" />
 </div>
 
@@ -23,7 +23,7 @@
 
 AI Engineer who turns ideas into production-ready AI products. I build intelligent systems that solve real business problems, and I contribute to open source projects like OpenCV and OpenVINO. Self-taught, hands-on and always shipping.
 
-> **Startup builder** — building a multi-agent AI platform that automates hiring for small teams (Top 179 / 6,000+ at Homingo Hackathon).
+> **Startup builder** — building a multi-agent AI platform that automates hiring for small teams (ranked 81st out of 6,000+ participants at Homingo Hackathon).
 
 <div align="center">
 <img src="https://img.shields.io/badge/GenAI%20%26%20AI%20Agents-312E81?style=for-the-badge" alt="GenAI &amp; AI Agents" /> <img src="https://img.shields.io/badge/Computer%20Vision%20%26%20Retrieval-155E75?style=for-the-badge" alt="Computer Vision &amp; Retrieval" /> <img src="https://img.shields.io/badge/AI%20Engineering-1E3A5F?style=for-the-badge" alt="AI Engineering" /> <img src="https://img.shields.io/badge/Machine%20Learning-3B2764?style=for-the-badge" alt="Machine Learning" />
@@ -180,7 +180,7 @@ AI Engineer who turns ideas into production-ready AI products. I build intellige
 <td valign="top" width="65%">
 <img src="https://img.shields.io/badge/HOMINGO%20HACKATHON%20%C2%B7%20EDITION%2001-6D28D9?style=flat-square" alt="HOMINGO HACKATHON · EDITION 01" />
 <h3>Certificate of Merit</h3>
-<p><b>Top 179 projects out of 6,000+ participants</b><br/>Shortlisted at a national-scale AI Engineering hackathon in December 2026.</p>
+<p><b>Ranked 81st out of 6,000+ participants</b><br/>Shortlisted in the Top 179 projects, then ranked 81st, at a national-scale AI Engineering hackathon in December 2026.</p>
 <p><a href="https://hackathon.homingo.co.in/verify/HKS-26-U4SMWE"><b>Verify certificate</b></a> &nbsp;·&nbsp; <code>HKS-26-U4SMWE</code></p>
 </td>
 <td valign="top" width="35%">
