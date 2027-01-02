@@ -3,7 +3,6 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/kazisufiyan-k2/kazisufiyan-k2/refs/heads/main/artificial%20intelligence%20robot.gif" width="72" alt="AI robot" /><br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=3000&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=55&amp;lines=AI+Engineer%3BGenAI+%26+LLM+Apps%3BAI+Agents%3BComputer+Vision%3BOpen+Source+Contributor" alt="AI Engineer, GenAI and LLM Apps, AI Agents, Computer Vision, Open Source Contributor" />
-<p><b>Surat, India</b> &nbsp;·&nbsp; Taking AI from prototype to production</p>
 </div>
 
 <div align="center">
