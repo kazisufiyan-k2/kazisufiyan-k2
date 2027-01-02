@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0D1117%2C45%3A312E81%2C100%3A0891B2&amp;height=190&amp;section=header&amp;text=Sufiyan+Kazi&amp;fontSize=56&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=AI+Engineer+and+AI+Team+Lead&amp;descSize=19&amp;descAlignY=58&amp;descColor=E0F2FE&amp;animation=fadeIn" width="100%" alt="Sufiyan Kazi" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0D1117%2C45%3A312E81%2C100%3A0891B2&amp;height=190&amp;section=header&amp;text=Sufiyan+Kazi&amp;fontSize=56&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=AI+Engineer&amp;descSize=19&amp;descAlignY=58&amp;descColor=E0F2FE&amp;animation=fadeIn" width="100%" alt="Sufiyan Kazi" />
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kazisufiyan-k2/kazisufiyan-k2/refs/heads/main/artificial%20intelligence%20robot.gif" width="72" alt="AI robot" /><br/>
